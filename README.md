@@ -58,7 +58,7 @@ Each tool returns typed JSON the agent can reason over.
 ## 🚀 Quick start
 
 ```bash
-git clone https://github.com/your-org/mcp-server-lighter.git
+git clone https://github.com/qduijvh04/MCP-Server-Lighter.git
 cd mcp-server-lighter
 pip install -r requirements.txt
 
